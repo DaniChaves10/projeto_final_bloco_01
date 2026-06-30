@@ -55,27 +55,21 @@ public abstract class ItemCatalogo {
 	}
 	
 	public void visualizar() {
-		
-		String tipo = "";
-		
-			switch(this.tipo) {
-			case 1:
-				tipo = "Produto";
-				break;
-			case 2:
-				tipo = "Serviço";
-				break;
-			}
+		String strTipo = "";
+		switch(this.tipo) {
+			case 1 -> strTipo = "Produto";
+			case 2 -> strTipo = "Serviço";
+		}
 		
 		
 		System.out.println("\n*****************************************************");
 		System.out.println("\n                     DADOS DO PRODUTO                ");
 		System.out.println("\n*****************************************************");
-        System.out.printf("Dados do Item:");
-        System.out.printf("ID: ", this.id);
-        System.out.printf("Nome: ", this.nome);
+        System.out.println("Dados do Item:");
+        System.out.println("ID: " + this.id);
+        System.out.println("Nome: " + this.nome);
         System.out.printf("Preço: %.2f%n", this.preco);
-        System.out.printf("Tipo: %s%n", tipo);
+        System.out.println("Tipo: " + strTipo);
 	}
 
 }
